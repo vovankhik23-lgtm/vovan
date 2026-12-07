@@ -1,27 +1,27 @@
-<!DOCTYPE html>
-<html lang="ru">
-  <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Расписание · П-21</title>
-  </head>
-  <body>
-    <header class="site-header">
-      <p class="logo">Расписание · П-21</p>
-      <nav class="site-nav" aria-label="Разделы страницы">
-        <a href="#schedule">Пары</a>
-        <a href="#notes">Заметки</a>
-        <a href="#contacts">Контакты</a>
-      </nav>
-    </header>
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
 
-    <main class="site-main" id="schedule">
-      <h1>Неделя 1–7 декабря</h1>
-      <p>Макет на Flex: шапка, навигация, основной блок, подвал.</p>
-    </main>
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: system-ui, sans-serif;
+  line-height: 1.45;
+  color: #1e293b;
+  background: #f1f5f9;
 
-    <footer class="site-footer" id="contacts">
-      <p>Иван Иванов · группа П-21 · 2026/2027</p>
-    </footer>
-  </body>
-</html>
+  /* страница = колонка: шапка → main → подвал */
+  display: flex;
+  flex-direction: column;
+}
+
+.site-main {
+  /* main забирает свободное место — footer уезжает вниз */
+  flex: 1;
+  padding: 24px 20px;
+  max-width: 960px;
+  width: 100%;
+  margin: 0 auto;
+}
